@@ -1,0 +1,5 @@
+*.class
+report.txt
+transactions.txt
+out/
+
